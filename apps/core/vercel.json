@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel/v1",
+  "crons": [
+    {
+      "path": "/api/cron/poll",
+      "schedule": "* * * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/cron/poll/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/payment/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/payment/[id]/qris.png/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}

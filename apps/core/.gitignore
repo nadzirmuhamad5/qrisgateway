@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+.yarn/*
+
+# Build output
+.next/
+out/
+dist/
+build/
+
+# Database (dev only — use Postgres in prod)
+db/*.db
+db/*.db-wal
+db/*.db-shm
+db/test.db*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+dev.log
+server.log
+/tmp/
+
+# Coverage
+coverage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# Drizzle
+drizzle/
+
+# Tests
+test-results/
+playwright-report/
+
+# Screenshots (download dir)
+download/
+
+# Auto-dev logs
+/tmp/dev-persistent.log
+/tmp/auto-dev.log
+
+# Bun
+bun.lockb
+
+# Misc
+.cache/
+.tmp/
